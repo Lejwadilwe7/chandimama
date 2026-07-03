@@ -1,0 +1,495 @@
+/* ==========================================
+   HAPPY BIRTHDAY WEBSITE
+   BY UNCLE HUNCHO ❤️
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:linear-gradient(-45deg,#ff6ec7,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation:bg 15s ease infinite;
+    color:white;
+
+}
+
+/* Animated Background */
+
+@keyframes bg{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
+
+/* Scroll Bar */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:white;
+border-radius:20px;
+
+}
+
+/* Progress Bar */
+
+#progress-bar{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:6px;
+
+width:0;
+
+background:#ffffff;
+
+z-index:9999;
+
+}
+
+/* Sections */
+
+section{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:100px 20px;
+
+}
+
+/* Container */
+
+.container{
+
+max-width:1100px;
+
+}
+
+/* Headings */
+
+h1{
+
+font-size:65px;
+
+font-weight:700;
+
+margin-bottom:20px;
+
+}
+
+h2{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+font-family:'Great Vibes',cursive;
+
+}
+
+h5{
+
+letter-spacing:3px;
+
+margin-bottom:15px;
+
+}
+
+p{
+
+font-size:22px;
+
+line-height:2;
+
+}
+
+/* Hero */
+
+#hero{
+
+text-align:center;
+
+}
+
+.scroll-down{
+
+margin-top:50px;
+
+font-size:45px;
+
+animation:bounce 2s infinite;
+
+}
+
+@keyframes bounce{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(15px);
+
+}
+
+}
+
+/* Story */
+
+#story{
+
+text-align:center;
+
+}
+
+/* Gallery */
+
+#gallery img{
+
+width:100%;
+
+height:350px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+transition:.5s;
+
+margin-bottom:30px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.3);
+
+cursor:pointer;
+
+}
+
+#gallery img:hover{
+
+transform:scale(1.05);
+
+}
+
+/* Reasons */
+
+.reason{
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(15px);
+
+padding:25px;
+
+margin:20px 0;
+
+border-radius:20px;
+
+font-size:24px;
+
+transition:.4s;
+
+}
+
+.reason:hover{
+
+transform:translateX(15px);
+
+background:rgba(255,255,255,.25);
+
+}
+
+/* Birthday */
+
+.cake{
+
+font-size:120px;
+
+margin-top:30px;
+
+animation:heartbeat 1.5s infinite;
+
+}
+
+/* Letter */
+
+#letter{
+
+text-align:center;
+
+}
+
+#typewriter{
+
+font-size:28px;
+
+line-height:2;
+
+max-width:900px;
+
+margin:auto;
+
+min-height:350px;
+
+}
+
+/* Final */
+
+#final{
+
+text-align:center;
+
+}
+
+.big-heart{
+
+font-size:150px;
+
+margin-top:40px;
+
+animation:heartbeat 1.2s infinite;
+
+}
+
+#loveReveal{
+
+font-family:'Great Vibes',cursive;
+
+font-size:90px;
+
+margin-bottom:30px;
+
+text-shadow:0 0 25px rgba(255,255,255,.7);
+
+}
+
+/* Heart Beat */
+
+@keyframes heartbeat{
+
+0%{
+transform:scale(1);
+}
+
+25%{
+transform:scale(1.15);
+}
+
+50%{
+transform:scale(.95);
+}
+
+75%{
+transform:scale(1.2);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* Floating Hearts */
+
+.hearts{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+.heart{
+
+position:absolute;
+
+font-size:20px;
+
+animation:float linear forwards;
+
+opacity:.8;
+
+}
+
+@keyframes float{
+
+from{
+
+transform:translateY(110vh);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(-20vh);
+
+opacity:0;
+
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:992px){
+
+h1{
+
+font-size:48px;
+
+}
+
+h2{
+
+font-size:36px;
+
+}
+
+p{
+
+font-size:18px;
+
+}
+
+#gallery img{
+
+height:280px;
+
+}
+
+#loveReveal{
+
+font-size:60px;
+
+}
+
+.big-heart{
+
+font-size:100px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+section{
+
+padding:70px 20px;
+
+}
+
+h1{
+
+font-size:36px;
+
+}
+
+h2{
+
+font-size:28px;
+
+}
+
+h5{
+
+font-size:18px;
+
+}
+
+p{
+
+font-size:16px;
+
+line-height:1.8;
+
+}
+
+#gallery img{
+
+height:220px;
+
+}
+
+#typewriter{
+
+font-size:18px;
+
+}
+
+.reason{
+
+font-size:18px;
+
+padding:18px;
+
+}
+
+.big-heart{
+
+font-size:80px;
+
+}
+
+#loveReveal{
+
+font-size:45px;
+
+}
+
+}
